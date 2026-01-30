@@ -1,0 +1,6 @@
+ultralytics
+flask
+pandas
+openpyxl
+pillow
+numpy
